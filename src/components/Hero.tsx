@@ -135,11 +135,11 @@ export default function Hero() {
             </h1>
 
             <h2 className="text-sm sm:text-lg md:text-xl xl:text-2xl font-bold text-slate-800 mb-3 md:mb-6">
-              Aspiring Prompt Engineer & MERN Developer
+              Junior AI Engineer | MERN Developer
             </h2>
 
             <p className="text-xs sm:text-sm md:text-base xl:text-lg text-slate-700 mb-6 md:mb-10 leading-relaxed max-w-sm md:max-w-md">
-              Building full-stack applications with intelligent AI features &mdash; specializing in Prompt Engineering and the MERN stack.
+              Building AI-powered web applications with LLMs, Node.js and React.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-3 md:gap-4 relative z-50">

@@ -48,7 +48,7 @@ export const projects: Project[] = [
   },
   {
     id: "truthgrad",
-    title: "TruthGrad - AI-Powered Fake News Detection",
+    title: "TruthGuard - AI-Powered Fake News Detection",
     description: "Detects fake news using advanced AI/NLP techniques and Prompt Engineering with Large Language Models.",
     techStack: ["Next.js", "Python", "OpenAI API", "Tailwind CSS"],
     githubUrl: "https://github.com/Shakibsah191/Truthgard",

@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MD Shakib Al Hassan | Portfolio",
-  description: "Aspiring Prompt Engineer & MERN Developer",
+  title: "MD Shakib Al Hassan | Junior AI Engineer & MERN Developer",
+  description: "Junior AI Engineer | MERN Developer",
   icons: [
     {
       rel: "icon",
